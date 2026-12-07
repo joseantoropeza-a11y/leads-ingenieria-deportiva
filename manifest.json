@@ -8,15 +8,15 @@
   "size": 404
  },
  "/index.html": {
-  "hash": "4f36edd26e0e1c106c781708eb74a010",
-  "size": 771911
+  "hash": "77117c6fa0cfc1aa3baa1084c7c27b30",
+  "size": 815543
  },
  "/leads.csv": {
-  "hash": "23b9537cf530ac4b380be0c2a4013add",
-  "size": 352209
+  "hash": "ca1acca23db8fb97813e52fcbf9526c6",
+  "size": 376060
  },
  "/leads.json": {
-  "hash": "b61a6586a39c88d42e8a6727161c297f",
-  "size": 786417
+  "hash": "f188e6c55ac1050f4cb17193a3a5e0c2",
+  "size": 833070
  }
 }
